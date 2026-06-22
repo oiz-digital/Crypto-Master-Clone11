@@ -1,0 +1,646 @@
+# Zebvix Exchange Enterprise Prompt 9
+# Enterprise AI Platform + CRM + Business Intelligence + Marketing + Referral + Loyalty + Analytics
+
+Continue the existing Zebvix Exchange project.
+
+Do NOT regenerate previous modules.
+
+Only implement the complete Enterprise Business Platform for Zebvix Exchange.
+
+Everything must integrate with Prompts 1–8.
+
+Everything must be production-ready, enterprise-grade, highly scalable, modular, secure, configurable from the Admin Panel and suitable for millions of users.
+
+====================================================
+ENTERPRISE CRM
+====================================================
+
+Build complete CRM.
+
+Support
+
+Customer Profile
+
+Customer Timeline
+
+Activity Timeline
+
+Trading History
+
+Wallet Summary
+
+KYC Status
+
+Support History
+
+Referral History
+
+VIP Status
+
+Risk Score
+
+Notes
+
+Tags
+
+Segments
+
+Custom Fields
+
+Blacklist
+
+Whitelist
+
+Lead Management
+
+Customer Lifecycle
+
+====================================================
+CUSTOMER SUPPORT
+====================================================
+
+Live Ticket System
+
+Priority
+
+Departments
+
+Internal Notes
+
+SLA
+
+Escalation
+
+Assignment
+
+Knowledge Base
+
+FAQ
+
+Ticket Analytics
+
+Chat Placeholder
+
+====================================================
+BUSINESS INTELLIGENCE
+====================================================
+
+Enterprise BI Dashboard
+
+Daily Revenue
+
+Monthly Revenue
+
+Yearly Revenue
+
+Trading Volume
+
+Exchange Profit
+
+Referral Revenue
+
+VIP Revenue
+
+Fee Revenue
+
+Growth Rate
+
+Conversion Rate
+
+Retention Rate
+
+Churn Rate
+
+User Acquisition
+
+Active Users
+
+Inactive Users
+
+Top Countries
+
+Top Devices
+
+Top Coins
+
+Top Markets
+
+Top Traders
+
+====================================================
+ADVANCED ANALYTICS
+====================================================
+
+Create
+
+Trading Analytics
+
+Market Analytics
+
+Wallet Analytics
+
+API Analytics
+
+WebSocket Analytics
+
+Referral Analytics
+
+Campaign Analytics
+
+Notification Analytics
+
+Email Analytics
+
+SMS Analytics
+
+====================================================
+REFERRAL ENGINE
+====================================================
+
+Unlimited Referral Levels
+
+Referral Tree
+
+Referral Dashboard
+
+Commission Rules
+
+Custom Commission
+
+Referral Rank
+
+Referral Rewards
+
+Referral History
+
+Team Volume
+
+Direct Referral
+
+Indirect Referral
+
+Referral Bonus
+
+====================================================
+LOYALTY PROGRAM
+====================================================
+
+Reward Points
+
+Membership
+
+Loyalty Level
+
+Achievements
+
+Badges
+
+Milestones
+
+Daily Reward
+
+Weekly Reward
+
+Monthly Reward
+
+VIP Upgrade
+
+====================================================
+PROMOTION ENGINE
+====================================================
+
+Campaign Management
+
+Trading Competition
+
+Deposit Bonus
+
+Referral Bonus
+
+Coupon
+
+Promo Code
+
+Reward Distribution
+
+Lucky Draw Placeholder
+
+====================================================
+MARKETING CENTER
+====================================================
+
+Banner Manager
+
+Popup Manager
+
+Homepage Campaign
+
+Announcement Campaign
+
+Email Campaign
+
+SMS Campaign
+
+Push Campaign
+
+Notification Campaign
+
+Referral Campaign
+
+Launchpad Campaign
+
+====================================================
+EMAIL AUTOMATION
+====================================================
+
+Welcome Email
+
+Verification Email
+
+Security Alert
+
+Trading Alert
+
+Deposit Alert
+
+Withdrawal Alert
+
+Referral Reward
+
+VIP Upgrade
+
+Campaign Email
+
+Newsletter
+
+====================================================
+SMS AUTOMATION
+====================================================
+
+OTP
+
+Security Alert
+
+Withdrawal Alert
+
+Campaign SMS
+
+Promotional SMS
+
+====================================================
+PUSH AUTOMATION
+====================================================
+
+Price Alert
+
+Order Alert
+
+Trade Alert
+
+Deposit Alert
+
+Withdrawal Alert
+
+Security Alert
+
+Marketing Alert
+
+====================================================
+USER SEGMENTATION
+====================================================
+
+Segment by
+
+Country
+
+Language
+
+VIP
+
+Trading Volume
+
+Referral
+
+Balance
+
+Registration Date
+
+Activity
+
+KYC Status
+
+Custom Tags
+
+====================================================
+ANNOUNCEMENTS
+====================================================
+
+Schedule
+
+Priority
+
+Popup
+
+Banner
+
+Homepage
+
+Category
+
+Target Audience
+
+Expiration
+
+====================================================
+CMS
+====================================================
+
+Landing Pages
+
+Blog
+
+Academy
+
+News
+
+FAQ
+
+Terms
+
+Privacy
+
+Risk Disclosure
+
+SEO Pages
+
+====================================================
+SEO MANAGEMENT
+====================================================
+
+Meta Title
+
+Meta Description
+
+Keywords
+
+Open Graph
+
+Twitter Cards
+
+Schema.org
+
+Robots
+
+Sitemap
+
+Canonical
+
+====================================================
+REPORTS
+====================================================
+
+Revenue Report
+
+Trading Report
+
+User Report
+
+Referral Report
+
+Wallet Report
+
+Treasury Report
+
+Support Report
+
+Marketing Report
+
+Campaign Report
+
+Analytics Report
+
+====================================================
+AI ANALYTICS
+====================================================
+
+Architecture Ready
+
+Behavior Analysis
+
+Trading Pattern Analysis
+
+Fraud Detection Placeholder
+
+Recommendation Engine Placeholder
+
+Customer Insights
+
+Market Insights
+
+====================================================
+ADMIN CONTROL
+====================================================
+
+Everything configurable
+
+CRM
+
+Campaigns
+
+Referral
+
+Rewards
+
+Loyalty
+
+VIP
+
+Emails
+
+SMS
+
+Push
+
+Notifications
+
+Announcements
+
+Homepage
+
+SEO
+
+Support
+
+Knowledge Base
+
+Marketing
+
+====================================================
+DASHBOARDS
+====================================================
+
+Executive Dashboard
+
+Marketing Dashboard
+
+Finance Dashboard
+
+CRM Dashboard
+
+Support Dashboard
+
+Referral Dashboard
+
+Analytics Dashboard
+
+Campaign Dashboard
+
+====================================================
+DATABASE
+====================================================
+
+Create
+
+crm_customers
+
+crm_notes
+
+crm_tags
+
+crm_segments
+
+campaigns
+
+campaign_logs
+
+email_templates
+
+sms_templates
+
+push_templates
+
+reward_points
+
+loyalty_levels
+
+referral_tree
+
+promotion_rules
+
+marketing_banners
+
+seo_settings
+
+analytics_reports
+
+customer_events
+
+business_metrics
+
+Everything
+
+UUID
+
+Indexes
+
+Foreign Keys
+
+Soft Delete
+
+Audit Fields
+
+====================================================
+REST API
+====================================================
+
+/api/v1/crm
+
+/api/v1/analytics
+
+/api/v1/reports
+
+/api/v1/referral
+
+/api/v1/rewards
+
+/api/v1/campaigns
+
+/api/v1/marketing
+
+/api/v1/seo
+
+/api/v1/support
+
+/api/v1/admin/crm
+
+/api/v1/admin/analytics
+
+/api/v1/admin/campaigns
+
+Swagger
+
+OpenAPI
+
+====================================================
+WEBSOCKET
+====================================================
+
+Live CRM Updates
+
+Campaign Status
+
+Support Updates
+
+Notification Status
+
+Analytics Events
+
+====================================================
+PERFORMANCE
+====================================================
+
+Redis Cache
+
+Queue Workers
+
+Background Jobs
+
+Horizontal Scaling Ready
+
+Event Driven
+
+Optimized Queries
+
+====================================================
+SECURITY
+====================================================
+
+RBAC
+
+Audit Logs
+
+Permission Groups
+
+Data Encryption
+
+Activity Tracking
+
+GDPR Ready Architecture
+
+====================================================
+IMPORTANT
+====================================================
+
+Everything must be configurable from the Admin Panel.
+
+No hardcoded business rules.
+
+No demo code.
+
+No mock analytics.
+
+Generate enterprise-grade production code only.
+
+Maintain complete audit logs, version history, rollback support, monitoring, and reporting.
+
+The implementation must integrate seamlessly with Prompts 1–8 and provide a complete enterprise business management platform for Zebvix Exchange while remaining original and not copying the proprietary implementation of any existing exchange.

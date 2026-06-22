@@ -107,6 +107,17 @@ import AdminMobileDevicesPage from '@/pages/admin/mobile-devices';
 import AdminMobilePushPage from '@/pages/admin/mobile-push';
 import AdminMobileVersionsPage from '@/pages/admin/mobile-versions';
 
+// Enterprise Platform
+import AdminCrmPage from '@/pages/admin/crm';
+import AdminBIDashboardPage from '@/pages/admin/bi-dashboard';
+import AdminSupportTicketsPage from '@/pages/admin/support-tickets';
+import AdminCampaignsPage from '@/pages/admin/campaigns';
+import AdminMarketingPage from '@/pages/admin/marketing';
+import AdminLoyaltyPage from '@/pages/admin/loyalty';
+import AdminReferralEnginePage from '@/pages/admin/referral-engine';
+import AdminSeoPage from '@/pages/admin/seo';
+import AdminPromotionsPage from '@/pages/admin/promotions';
+
 import SupportPage from '@/pages/support';
 import SettingsPage from '@/pages/settings';
 import DownloadPage from '@/pages/download';
@@ -398,6 +409,35 @@ function Router() {
       </Route>
       <Route path="/admin/mobile-versions">
         <ProtectedRoute adminOnly><AdminMobileVersionsPage /></ProtectedRoute>
+      </Route>
+
+      {/* Enterprise Platform Routes */}
+      <Route path="/admin/crm">
+        <ProtectedRoute adminOnly><AdminCrmPage /></ProtectedRoute>
+      </Route>
+      <Route path="/admin/bi-dashboard">
+        <ProtectedRoute adminOnly><AdminBIDashboardPage /></ProtectedRoute>
+      </Route>
+      <Route path="/admin/support-tickets">
+        <ProtectedRoute adminOnly><AdminSupportTicketsPage /></ProtectedRoute>
+      </Route>
+      <Route path="/admin/campaigns">
+        <ProtectedRoute adminOnly><AdminCampaignsPage /></ProtectedRoute>
+      </Route>
+      <Route path="/admin/marketing">
+        <ProtectedRoute adminOnly><AdminMarketingPage /></ProtectedRoute>
+      </Route>
+      <Route path="/admin/loyalty">
+        <ProtectedRoute adminOnly><AdminLoyaltyPage /></ProtectedRoute>
+      </Route>
+      <Route path="/admin/referral-engine">
+        <ProtectedRoute adminOnly><AdminReferralEnginePage /></ProtectedRoute>
+      </Route>
+      <Route path="/admin/seo">
+        <ProtectedRoute adminOnly><AdminSeoPage /></ProtectedRoute>
+      </Route>
+      <Route path="/admin/promotions">
+        <ProtectedRoute adminOnly><AdminPromotionsPage /></ProtectedRoute>
       </Route>
 
       <Route component={NotFound} />

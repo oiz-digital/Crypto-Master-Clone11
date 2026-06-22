@@ -60,6 +60,15 @@ import mobileDeviceRouter from "./mobile-device";
 import mobileVersionRouter from "./mobile-version";
 import mobileNotificationRouter from "./mobile-notification";
 import adminMobileRouter from "./admin-mobile";
+// Enterprise Platform
+import adminCrmRouter from "./admin-crm";
+import adminBiRouter from "./admin-bi";
+import adminCampaignsRouter from "./admin-campaigns";
+import adminMarketingRouter from "./admin-marketing";
+import adminLoyaltyRouter from "./admin-loyalty";
+import adminReferralEngineRouter from "./admin-referral-engine";
+import adminSupportTicketsRouter from "./admin-support-tickets";
+import adminPromotionsRouter from "./admin-promotions";
 
 const router: IRouter = Router();
 
@@ -125,5 +134,14 @@ router.use("/v1/mobile/device", mobileDeviceRouter);
 router.use("/v1/mobile/version", mobileVersionRouter);
 router.use("/v1/mobile/notification", mobileNotificationRouter);
 router.use("/v1/admin/mobile", adminMobileRouter);
+// Enterprise Platform routes
+router.use("/v1/admin/crm", adminCrmRouter);
+router.use("/v1/admin/bi", adminBiRouter);
+router.use("/v1/admin/campaigns", adminCampaignsRouter);
+router.use("/v1/admin/marketing", adminMarketingRouter);
+router.use("/v1/admin/loyalty", adminLoyaltyRouter);
+router.use("/v1/admin/referral", adminReferralEngineRouter);
+router.use("/v1/admin/support-tickets", adminSupportTicketsRouter);
+router.use("/v1/admin/promotions", adminPromotionsRouter);
 
 export default router;

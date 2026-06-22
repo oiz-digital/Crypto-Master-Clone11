@@ -87,11 +87,32 @@ const adminLinks: NavGroup[] = [
     ]
   },
   {
+    group: "CRM & Support", links: [
+      { href: "/admin/crm", label: "CRM", icon: Users },
+      { href: "/admin/support-tickets", label: "Support Tickets", icon: Headphones },
+    ]
+  },
+  {
+    group: "Business Intelligence", links: [
+      { href: "/admin/bi-dashboard", label: "BI Dashboard", icon: BarChart3 },
+    ]
+  },
+  {
+    group: "Marketing & Growth", links: [
+      { href: "/admin/campaigns", label: "Campaigns", icon: Bell },
+      { href: "/admin/marketing", label: "Marketing Center", icon: Globe },
+      { href: "/admin/promotions", label: "Promotions & Coupons", icon: Gift },
+      { href: "/admin/loyalty", label: "Loyalty Program", icon: Crown },
+      { href: "/admin/referral-engine", label: "Referral Engine", icon: ChevronRight },
+      { href: "/admin/seo", label: "SEO Management", icon: Search },
+    ]
+  },
+  {
     group: "Content", links: [
       { href: "/admin/cms", label: "CMS", icon: BookOpen },
       { href: "/admin/media", label: "Media Library", icon: Image },
       { href: "/admin/notifications", label: "Notifications", icon: Bell },
-      { href: "/admin/support", label: "Support", icon: Headphones },
+      { href: "/admin/support", label: "Support (Legacy)", icon: Headphones },
     ]
   },
   {
