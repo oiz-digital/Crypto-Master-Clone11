@@ -1,0 +1,22 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: zebvix-config
+  namespace: zebvix-production
+  labels:
+    app.kubernetes.io/name: zebvix-api
+    app.kubernetes.io/component: config
+data:
+  NODE_ENV: "production"
+  PORT: "8080"
+  LOG_LEVEL: "info"
+  TZ: "UTC"
+  DB_POOL_MIN: "5"
+  DB_POOL_MAX: "20"
+  RATE_LIMIT_WINDOW_MS: "60000"
+  RATE_LIMIT_MAX: "1000"
+  SESSION_TTL_HOURS: "24"
+  WORKER_CONCURRENCY: "5"
+  SCHEDULER_ENABLED: "true"
+  METRICS_INTERVAL_SEC: "30"
+  HEALTH_CHECK_INTERVAL_SEC: "60"

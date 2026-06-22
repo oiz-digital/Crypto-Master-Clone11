@@ -1,3 +1,5 @@
 - [Enterprise schema](enterprise-schema.md) — Enterprise tables live in lib/db/src/schema/enterprise.ts; exported via index.ts; pushed to DB.
 - [Enterprise routes](enterprise-routes.md) — 8 new enterprise API route files wired into api-server routes/index.ts under /v1/admin/*.
 - [Enterprise frontend](enterprise-frontend.md) — 9 new admin pages + AdminLayout nav groups + App.tsx routes added for enterprise features.
+- [Infrastructure schema placement](infra-schema.md) — infra tables in lib/db/src/schema/infrastructure.ts; backupHistoryTable/systemAlertsTable stay in risk.ts (already existed there).
+- [AuthRequest user fields](auth-request.md) — AuthRequest exposes `req.userId` and `req.userRole`, NOT `req.user.id`; backupHistoryTable uses `backupType`/`fileSizeMb`/`initiatedBy`, not `type`/`sizeBytes`/`label`.

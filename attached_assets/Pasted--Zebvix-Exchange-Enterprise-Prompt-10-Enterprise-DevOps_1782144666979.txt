@@ -1,0 +1,712 @@
+# Zebvix Exchange Enterprise Prompt 10
+# Enterprise DevOps + High Availability + Kubernetes + Disaster Recovery + Multi-Region + Production Infrastructure
+
+Continue the existing Zebvix Exchange project.
+
+Do NOT regenerate previous modules.
+
+Implement the complete Enterprise Infrastructure Platform for Zebvix Exchange.
+
+Everything must integrate seamlessly with Prompts 1–9.
+
+Generate production-grade infrastructure architecture capable of serving millions of users with zero downtime, high availability, disaster recovery, enterprise monitoring, auto scaling, and cloud deployment.
+
+Everything must be configurable from the Admin Panel whenever applicable.
+
+====================================================
+PRODUCTION ENVIRONMENTS
+====================================================
+
+Support
+
+Development
+
+Testing
+
+QA
+
+UAT
+
+Staging
+
+Production
+
+Disaster Recovery
+
+Sandbox
+
+====================================================
+DOCKER
+====================================================
+
+Dockerize every service.
+
+Create
+
+Dockerfile
+
+Docker Compose
+
+Environment Profiles
+
+Health Checks
+
+Restart Policy
+
+Resource Limits
+
+Secrets Management
+
+====================================================
+KUBERNETES
+====================================================
+
+Architecture Ready
+
+Deployments
+
+Services
+
+Ingress
+
+ConfigMaps
+
+Secrets
+
+Persistent Volumes
+
+Autoscaling
+
+Namespaces
+
+Resource Limits
+
+Rolling Updates
+
+====================================================
+LOAD BALANCER
+====================================================
+
+Support
+
+Nginx
+
+HAProxy
+
+Cloud Load Balancer
+
+Sticky Session
+
+SSL
+
+HTTP2
+
+HTTP3 Ready
+
+====================================================
+HIGH AVAILABILITY
+====================================================
+
+API Failover
+
+WebSocket Failover
+
+Redis Failover
+
+Database Failover
+
+Worker Failover
+
+Matching Engine Failover
+
+Health Detection
+
+Automatic Recovery
+
+====================================================
+DATABASE
+====================================================
+
+PostgreSQL
+
+Primary
+
+Read Replica
+
+Automatic Failover Ready
+
+Connection Pool
+
+Partitioning
+
+Index Optimization
+
+Backup
+
+Restore
+
+Point In Time Recovery Ready
+
+====================================================
+REDIS
+====================================================
+
+Redis Cluster Ready
+
+Master
+
+Replica
+
+Sentinel Ready
+
+Persistence
+
+Pub/Sub
+
+Cache
+
+Rate Limiter
+
+Queue
+
+====================================================
+QUEUE
+====================================================
+
+BullMQ
+
+Retry
+
+Dead Letter Queue
+
+Delayed Jobs
+
+Priority Queue
+
+Scheduled Jobs
+
+Queue Dashboard
+
+====================================================
+BACKGROUND WORKERS
+====================================================
+
+Workers
+
+Notifications
+
+Emails
+
+SMS
+
+Settlement
+
+Reports
+
+Analytics
+
+Referral
+
+Rewards
+
+Scheduler
+
+Cleanup
+
+====================================================
+SCHEDULER
+====================================================
+
+Cron Jobs
+
+Daily Reports
+
+Monthly Reports
+
+Wallet Cleanup
+
+Session Cleanup
+
+Log Cleanup
+
+Database Cleanup
+
+Backup
+
+Health Check
+
+====================================================
+CDN
+====================================================
+
+Images
+
+Videos
+
+Documents
+
+Static Assets
+
+Global CDN Ready
+
+====================================================
+FILE STORAGE
+====================================================
+
+Architecture Ready
+
+Local Storage
+
+S3 Compatible Storage
+
+Cloud Storage
+
+Media Optimization
+
+====================================================
+SSL
+====================================================
+
+HTTPS
+
+TLS
+
+Automatic Renewal
+
+Security Headers
+
+HSTS
+
+====================================================
+SECRETS
+====================================================
+
+Environment Variables
+
+Secret Manager Ready
+
+Encrypted Configuration
+
+API Keys
+
+Private Keys
+
+====================================================
+MONITORING
+====================================================
+
+Prometheus Ready
+
+Grafana Ready
+
+OpenTelemetry Ready
+
+Jaeger Ready
+
+ELK Ready
+
+Health Checks
+
+Metrics
+
+====================================================
+APPLICATION METRICS
+====================================================
+
+CPU
+
+RAM
+
+Disk
+
+Database
+
+Redis
+
+API
+
+Workers
+
+Queue
+
+Matching Engine
+
+WebSocket
+
+Latency
+
+Orders/sec
+
+Trades/sec
+
+Errors/sec
+
+====================================================
+LOGGING
+====================================================
+
+Structured Logs
+
+JSON Logs
+
+Audit Logs
+
+Application Logs
+
+Security Logs
+
+Performance Logs
+
+Database Logs
+
+====================================================
+ALERTING
+====================================================
+
+CPU Alert
+
+RAM Alert
+
+Disk Alert
+
+API Down
+
+Database Down
+
+Redis Down
+
+Worker Down
+
+Matching Engine Down
+
+SMTP Failure
+
+SMS Failure
+
+Notification Failure
+
+====================================================
+DISASTER RECOVERY
+====================================================
+
+Automatic Backup
+
+Manual Backup
+
+Restore
+
+Recovery Dashboard
+
+Snapshot
+
+Rollback
+
+Recovery Testing
+
+====================================================
+AUTO SCALING
+====================================================
+
+Architecture Ready
+
+API
+
+Workers
+
+WebSocket
+
+Matching Engine
+
+Redis
+
+Database
+
+====================================================
+MULTI REGION
+====================================================
+
+Architecture Ready
+
+Asia
+
+Europe
+
+USA
+
+Failover
+
+Geo Routing
+
+Global DNS
+
+====================================================
+CI/CD
+====================================================
+
+GitHub Actions
+
+Build
+
+Test
+
+Lint
+
+Deploy
+
+Rollback
+
+Release Notes
+
+Version Tagging
+
+====================================================
+API GATEWAY
+====================================================
+
+Rate Limiting
+
+Authentication
+
+Authorization
+
+Load Balancing
+
+Caching
+
+Compression
+
+Monitoring
+
+====================================================
+SECURITY
+====================================================
+
+WAF Ready
+
+DDoS Protection Ready
+
+Bot Protection Ready
+
+Rate Limiter
+
+TLS
+
+JWT
+
+RBAC
+
+Audit Logs
+
+====================================================
+BUSINESS CONTINUITY
+====================================================
+
+Maintenance Mode
+
+Graceful Shutdown
+
+Graceful Restart
+
+Emergency Stop
+
+Emergency Resume
+
+Feature Flags
+
+====================================================
+ADMIN INFRASTRUCTURE CENTER
+====================================================
+
+Infrastructure Dashboard
+
+Server Status
+
+API Status
+
+Redis Status
+
+Database Status
+
+Workers
+
+Scheduler
+
+Queue
+
+Matching Engine
+
+WebSocket
+
+Storage
+
+CDN
+
+SSL
+
+DNS
+
+Health Checks
+
+Live Metrics
+
+====================================================
+ADMIN CONTROLS
+====================================================
+
+Restart Services
+
+Stop Services
+
+Start Services
+
+Maintenance
+
+Feature Flags
+
+System Broadcast
+
+Cache Clear
+
+Queue Retry
+
+Queue Purge
+
+Session Cleanup
+
+Log Cleanup
+
+Backup
+
+Restore
+
+Export Logs
+
+Download Reports
+
+====================================================
+PERFORMANCE TARGET
+====================================================
+
+Support
+
+10 Million Registered Users
+
+1 Million Concurrent Users
+
+100,000+ WebSocket Connections
+
+50,000+ API Requests/sec
+
+100,000+ Orders/sec Architecture Ready
+
+Millions of Open Orders
+
+Horizontal Scaling
+
+Zero Downtime
+
+99.99% Availability Target
+
+====================================================
+DATABASE
+====================================================
+
+Create
+
+system_config
+
+system_metrics
+
+system_alerts
+
+health_checks
+
+deployment_history
+
+backup_history
+
+restore_history
+
+queue_jobs
+
+worker_logs
+
+scheduler_logs
+
+server_status
+
+Everything
+
+UUID
+
+Indexes
+
+Foreign Keys
+
+Soft Delete
+
+Audit Fields
+
+====================================================
+REST API
+====================================================
+
+/api/v1/system
+
+/api/v1/health
+
+/api/v1/metrics
+
+/api/v1/infrastructure
+
+/api/v1/backup
+
+/api/v1/restore
+
+/api/v1/deployment
+
+/api/v1/admin/system
+
+/api/v1/admin/health
+
+/api/v1/admin/infrastructure
+
+Swagger
+
+OpenAPI
+
+====================================================
+FINAL REQUIREMENTS
+====================================================
+
+Generate only enterprise-grade production code.
+
+No demo code.
+
+No fake monitoring.
+
+No mock infrastructure.
+
+No hardcoded configuration.
+
+Everything configurable from the Admin Panel.
+
+Maintain complete audit logs.
+
+Maintain version history.
+
+Support rollback.
+
+Support future microservices migration.
+
+Support future Kafka migration.
+
+Support future Kubernetes deployment.
+
+Support future blockchain nodes.
+
+Support future AI services.
+
+Support future global multi-region deployment.
+
+The complete Zebvix Exchange must be modular, scalable, secure, cloud-native, highly available, production-ready, and suitable for becoming a global cryptocurrency exchange platform while using original architecture, original branding, and original implementation.

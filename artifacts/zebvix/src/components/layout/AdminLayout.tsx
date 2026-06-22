@@ -10,7 +10,8 @@ import {
   Lock, Code2, HardDrive, Shield, ChevronDown, Layers,
   BookOpen, BarChart2, Globe, Key, Wrench, RefreshCw, Search,
   UserCheck, AlertTriangle, DollarSign, Briefcase, Network, Server,
-  Link2, SquareStack, Fuel, Rocket, Building2, Smartphone, PackageCheck
+  Link2, SquareStack, Fuel, Rocket, Building2, Smartphone, PackageCheck,
+  GitBranch, RotateCcw, Clock, MonitorCog, CloudCog
 } from "lucide-react";
 
 type NavItem = {
@@ -123,6 +124,14 @@ const adminLinks: NavGroup[] = [
       { href: "/admin/security-center", label: "Security Center", icon: Lock },
       { href: "/admin/developer", label: "Developer Tools", icon: Code2 },
       { href: "/admin/backups", label: "Backups", icon: HardDrive },
+    ]
+  },
+  {
+    group: "DevOps & Infrastructure", links: [
+      { href: "/admin/infrastructure", label: "Infrastructure", icon: MonitorCog },
+      { href: "/admin/deployments", label: "Deployments", icon: GitBranch },
+      { href: "/admin/backup-restore", label: "Backup & Restore", icon: RotateCcw },
+      { href: "/admin/feature-flags", label: "Feature Flags", icon: Flag },
     ]
   },
   {

@@ -1,0 +1,93 @@
+# ──────────────────────────────────────────────────
+# Zebvix Exchange — Docker Compose (Production)
+# Usage: docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d
+# ──────────────────────────────────────────────────
+version: "3.9"
+
+services:
+
+  # ── PostgreSQL Primary ─────────────────────────────────────────────────────
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes:
+      - postgres_prod_data:/var/lib/postgresql/data
+      - ./infra/postgres/postgresql.conf:/etc/postgresql/postgresql.conf:ro
+    command: postgres -c config_file=/etc/postgresql/postgresql.conf
+    deploy:
+      resources:
+        limits:
+          cpus: "4"
+          memory: "8g"
+
+  # ── Redis ──────────────────────────────────────────────────────────────────
+  redis:
+    deploy:
+      resources:
+        limits:
+          cpus: "2"
+          memory: "4g"
+
+  # ── API Server ─────────────────────────────────────────────────────────────
+  api:
+    image: ${DOCKER_REGISTRY}/zebvix-api:${IMAGE_TAG:-latest}
+    environment:
+      NODE_ENV: production
+      PORT: 8080
+      DATABASE_URL: ${DATABASE_URL}
+      REDIS_URL: ${REDIS_URL}
+      SESSION_SECRET: ${SESSION_SECRET}
+      JWT_SECRET: ${JWT_SECRET}
+      LOG_LEVEL: info
+    deploy:
+      replicas: ${API_REPLICAS:-3}
+      update_config:
+        parallelism: 1
+        delay: 10s
+        failure_action: rollback
+        order: start-first
+      rollback_config:
+        parallelism: 1
+        delay: 5s
+      restart_policy:
+        condition: on-failure
+        delay: 5s
+        max_attempts: 3
+      resources:
+        limits:
+          cpus: "2"
+          memory: "2g"
+        reservations:
+          cpus: "0.5"
+          memory: "512m"
+
+  # ── Background Workers ─────────────────────────────────────────────────────
+  worker:
+    image: ${DOCKER_REGISTRY}/zebvix-api:${IMAGE_TAG:-latest}
+    command: ["node", "--enable-source-maps", "./dist/worker-entry.mjs"]
+    environment:
+      NODE_ENV: production
+      DATABASE_URL: ${DATABASE_URL}
+      REDIS_URL: ${REDIS_URL}
+      SESSION_SECRET: ${SESSION_SECRET}
+      WORKER_CONCURRENCY: ${WORKER_CONCURRENCY:-5}
+    depends_on:
+      - redis
+      - postgres
+    deploy:
+      replicas: ${WORKER_REPLICAS:-2}
+      resources:
+        limits:
+          cpus: "1"
+          memory: "1g"
+
+volumes:
+  postgres_prod_data:
+    driver: local
+    driver_opts:
+      type: none
+      o: bind
+      device: ${DATA_DIR:-/data}/postgres

@@ -79,6 +79,9 @@ import AdminMedia from '@/pages/admin/media';
 import AdminSecurityCenter from '@/pages/admin/security-center';
 import AdminDeveloper from '@/pages/admin/developer';
 import AdminBackups from '@/pages/admin/backups';
+import AdminInfrastructurePage from '@/pages/admin/infrastructure';
+import AdminDeploymentPage from '@/pages/admin/deployment';
+import AdminBackupRestorePage from '@/pages/admin/backup';
 import AdminMonitoring from '@/pages/admin/monitoring';
 import AdminCms from '@/pages/admin/cms';
 
@@ -342,6 +345,17 @@ function Router() {
       </Route>
       <Route path="/admin/backups">
         <ProtectedRoute adminOnly><AdminBackups /></ProtectedRoute>
+      </Route>
+
+      {/* DevOps & Infrastructure Routes */}
+      <Route path="/admin/infrastructure">
+        <ProtectedRoute adminOnly><AdminInfrastructurePage /></ProtectedRoute>
+      </Route>
+      <Route path="/admin/deployments">
+        <ProtectedRoute adminOnly><AdminDeploymentPage /></ProtectedRoute>
+      </Route>
+      <Route path="/admin/backup-restore">
+        <ProtectedRoute adminOnly><AdminBackupRestorePage /></ProtectedRoute>
       </Route>
 
       {/* Admin Advanced Trading Routes */}

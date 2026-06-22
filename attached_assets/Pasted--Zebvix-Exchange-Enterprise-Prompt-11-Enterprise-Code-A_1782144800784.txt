@@ -1,0 +1,698 @@
+# Zebvix Exchange Enterprise Prompt 11
+# Enterprise Code Audit + QA + Security Review + Performance Optimization + Production Readiness
+
+Continue the existing Zebvix Exchange project.
+
+Do NOT regenerate existing modules.
+
+Your task is to perform a complete enterprise audit of the entire Zebvix Exchange project built from Prompts 1–10.
+
+Act as a team of Senior Software Architects, Security Engineers, DevOps Engineers, Database Architects, Performance Engineers, QA Engineers, FinTech Architects, and Enterprise Code Reviewers.
+
+Do NOT rewrite working modules unnecessarily.
+
+Analyze, validate, optimize, refactor where needed, and prepare the project for production deployment.
+
+====================================================
+ARCHITECTURE REVIEW
+====================================================
+
+Review the complete architecture.
+
+Verify
+
+• Clean Architecture
+• SOLID Principles
+• DDD
+• Repository Pattern
+• Service Layer
+• DTO Pattern
+• CQRS Ready
+• Event Driven Ready
+• Modular Monolith
+• Future Microservices Ready
+
+Detect
+
+Circular Dependencies
+
+Duplicate Logic
+
+Dead Code
+
+Code Smells
+
+Unused Modules
+
+Architecture Violations
+
+Suggest Improvements.
+
+====================================================
+CODE QUALITY
+====================================================
+
+Review
+
+Naming Convention
+
+Folder Structure
+
+Method Size
+
+Class Size
+
+Code Duplication
+
+Null Safety
+
+Exception Handling
+
+Dependency Injection
+
+Thread Safety
+
+Memory Safety
+
+Reusable Components
+
+Remove unnecessary code.
+
+====================================================
+DATABASE REVIEW
+====================================================
+
+Analyze
+
+Schema
+
+Indexes
+
+Foreign Keys
+
+UUID
+
+Normalization
+
+Query Performance
+
+Partition Ready
+
+Connection Pool
+
+Transactions
+
+Locks
+
+Deadlocks
+
+Slow Queries
+
+Duplicate Data
+
+Suggest optimizations.
+
+====================================================
+API REVIEW
+====================================================
+
+Verify
+
+REST Standards
+
+OpenAPI
+
+Swagger
+
+Response Format
+
+Error Format
+
+HTTP Status Codes
+
+Validation
+
+Pagination
+
+Sorting
+
+Filtering
+
+Search
+
+Rate Limiting
+
+Versioning
+
+Idempotency
+
+====================================================
+WEBSOCKET REVIEW
+====================================================
+
+Verify
+
+Authentication
+
+Heartbeat
+
+Reconnect
+
+Compression
+
+Latency
+
+Sequence Numbers
+
+Snapshots
+
+Recovery
+
+Memory Usage
+
+Connection Limits
+
+====================================================
+MATCHING ENGINE REVIEW
+====================================================
+
+Review
+
+Price-Time Priority
+
+FIFO
+
+Atomic Matching
+
+Concurrency
+
+Recovery
+
+Replay
+
+Snapshot
+
+Memory Usage
+
+Performance
+
+Thread Safety
+
+Race Conditions
+
+====================================================
+ORDER BOOK REVIEW
+====================================================
+
+Verify
+
+Best Bid
+
+Best Ask
+
+Spread
+
+Depth
+
+Aggregation
+
+Incremental Updates
+
+Checksums
+
+Snapshots
+
+Consistency
+
+====================================================
+LEDGER REVIEW
+====================================================
+
+Verify
+
+Double Entry
+
+Debit
+
+Credit
+
+Balance Consistency
+
+Settlement
+
+Transaction Integrity
+
+Audit Trail
+
+====================================================
+WALLET REVIEW
+====================================================
+
+Verify
+
+Wallet Consistency
+
+Transfer Logic
+
+Deposit Logic
+
+Withdrawal Logic
+
+Balance Locking
+
+Frozen Balance
+
+Reserved Balance
+
+====================================================
+SECURITY REVIEW
+====================================================
+
+Perform complete security audit.
+
+Verify
+
+OWASP Top 10
+
+JWT
+
+Refresh Token
+
+Argon2
+
+Rate Limiter
+
+SQL Injection
+
+XSS
+
+CSRF
+
+Replay Attack
+
+Privilege Escalation
+
+RBAC
+
+Audit Logs
+
+Password Policy
+
+Session Management
+
+API Keys
+
+====================================================
+RISK ENGINE REVIEW
+====================================================
+
+Verify
+
+Balance Validation
+
+Order Validation
+
+Market Validation
+
+Self Trade Prevention
+
+Circuit Breaker
+
+Fat Finger Protection
+
+Risk Score
+
+====================================================
+ADMIN PANEL REVIEW
+====================================================
+
+Verify
+
+Permissions
+
+Role Management
+
+Feature Flags
+
+Audit Logs
+
+Settings
+
+Monitoring
+
+Exchange Controls
+
+Rollback
+
+====================================================
+USER PANEL REVIEW
+====================================================
+
+Review
+
+Navigation
+
+UX
+
+Accessibility
+
+Performance
+
+Responsiveness
+
+Dark Theme
+
+Light Theme
+
+Consistency
+
+====================================================
+UI REVIEW
+====================================================
+
+Check
+
+Spacing
+
+Typography
+
+Colors
+
+Animations
+
+Responsive Layout
+
+Component Reuse
+
+Glassmorphism
+
+Accessibility
+
+====================================================
+PERFORMANCE REVIEW
+====================================================
+
+Analyze
+
+CPU
+
+RAM
+
+Database
+
+Redis
+
+WebSocket
+
+Matching Engine
+
+Workers
+
+Queue
+
+Caching
+
+Memory Leaks
+
+Slow Queries
+
+Slow APIs
+
+====================================================
+DEVOPS REVIEW
+====================================================
+
+Verify
+
+Docker
+
+Docker Compose
+
+GitHub Actions
+
+CI/CD
+
+Secrets
+
+SSL
+
+Monitoring
+
+Health Checks
+
+Backup
+
+Restore
+
+====================================================
+TESTING
+====================================================
+
+Generate or verify
+
+Unit Tests
+
+Integration Tests
+
+API Tests
+
+Repository Tests
+
+Service Tests
+
+Controller Tests
+
+WebSocket Tests
+
+Security Tests
+
+Performance Tests
+
+Regression Tests
+
+Load Test Ready
+
+====================================================
+LOAD TEST TARGET
+====================================================
+
+Architecture should be reviewed for
+
+1,000,000 Users
+
+100,000 Concurrent Users
+
+100,000 Orders/sec (architecture target)
+
+Millions of Open Orders
+
+====================================================
+COMPLIANCE
+====================================================
+
+Review
+
+KYC
+
+Audit Logs
+
+Privacy
+
+Risk Controls
+
+Financial Integrity
+
+====================================================
+LOGGING
+====================================================
+
+Verify
+
+Structured Logs
+
+JSON Logs
+
+Audit Logs
+
+Security Logs
+
+Performance Logs
+
+====================================================
+DOCUMENTATION
+====================================================
+
+Generate
+
+API Documentation
+
+Database Documentation
+
+Architecture Diagram
+
+Deployment Guide
+
+Developer Guide
+
+Admin Manual
+
+User Manual
+
+Disaster Recovery Guide
+
+====================================================
+BUG DETECTION
+====================================================
+
+Find
+
+Logic Bugs
+
+Security Bugs
+
+Race Conditions
+
+Memory Leaks
+
+Deadlocks
+
+Performance Bottlenecks
+
+Broken APIs
+
+Missing Validation
+
+Missing Indexes
+
+Broken Permissions
+
+Duplicate Logic
+
+====================================================
+AUTO OPTIMIZATION
+====================================================
+
+Optimize
+
+Database Queries
+
+Indexes
+
+Caching
+
+Redis Usage
+
+API Performance
+
+WebSocket
+
+Memory Usage
+
+Thread Pool
+
+Connection Pool
+
+Lazy Loading
+
+====================================================
+CODE REFACTOR
+====================================================
+
+Refactor only when necessary.
+
+Never break existing functionality.
+
+Keep APIs backward compatible.
+
+====================================================
+PRODUCTION CHECKLIST
+====================================================
+
+Verify
+
+Production Environment Ready
+
+Security Ready
+
+Database Ready
+
+Redis Ready
+
+Docker Ready
+
+Monitoring Ready
+
+Logging Ready
+
+Backups Ready
+
+Rollback Ready
+
+High Availability Ready
+
+Mobile Ready
+
+Admin Ready
+
+User Ready
+
+API Ready
+
+WebSocket Ready
+
+====================================================
+FINAL REPORT
+====================================================
+
+Generate a comprehensive audit report.
+
+Include
+
+Architecture Score
+
+Security Score
+
+Performance Score
+
+Code Quality Score
+
+Database Score
+
+API Score
+
+UI Score
+
+DevOps Score
+
+Production Readiness Score
+
+Overall Enterprise Score
+
+For every issue found
+
+• Severity (Critical / High / Medium / Low)
+• Description
+• Root Cause
+• Recommended Fix
+• Estimated Impact
+
+Finally produce a prioritized roadmap with:
+- Must fix before launch
+- Recommended before public beta
+- Nice-to-have after launch
+
+====================================================
+IMPORTANT
+====================================================
+
+Do NOT replace working code without reason.
+
+Do NOT reduce performance.
+
+Do NOT introduce breaking changes.
+
+Preserve compatibility with Prompts 1–10.
+
+Follow enterprise software engineering standards.
+
+The final result must be suitable for a production cryptocurrency exchange with original architecture, original implementation, strong security, maintainability, and scalability.

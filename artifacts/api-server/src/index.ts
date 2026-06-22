@@ -4,6 +4,8 @@ import { logger } from "./lib/logger";
 import { initEngine, stopEngine } from "./engine";
 import { wsGateway } from "./ws/ws-gateway";
 import { registerAdapters } from "./blockchain/registry";
+import { registerWorkers } from "./queue/workers";
+import { startScheduler, stopScheduler } from "./scheduler/scheduler";
 
 const rawPort = process.env["PORT"];
 if (!rawPort) throw new Error("PORT environment variable is required but was not provided.");
@@ -19,6 +21,7 @@ wsGateway.attach(server);
 function shutdown() {
   logger.info("Shutting down…");
   stopEngine();
+  stopScheduler();
   wsGateway.stop();
   server.close(() => {
     logger.info("HTTP server closed");
@@ -32,6 +35,10 @@ process.on("SIGINT", shutdown);
 
 // Register blockchain adapters
 registerAdapters();
+
+// Register background workers & start scheduler
+registerWorkers();
+startScheduler();
 
 // Start engine then listen
 initEngine()

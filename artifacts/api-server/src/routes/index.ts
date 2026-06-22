@@ -69,6 +69,8 @@ import adminLoyaltyRouter from "./admin-loyalty";
 import adminReferralEngineRouter from "./admin-referral-engine";
 import adminSupportTicketsRouter from "./admin-support-tickets";
 import adminPromotionsRouter from "./admin-promotions";
+import adminInfrastructureRouter from "./admin-infrastructure";
+import metricsRouter from "./metrics";
 
 const router: IRouter = Router();
 
@@ -134,6 +136,9 @@ router.use("/v1/mobile/device", mobileDeviceRouter);
 router.use("/v1/mobile/version", mobileVersionRouter);
 router.use("/v1/mobile/notification", mobileNotificationRouter);
 router.use("/v1/admin/mobile", adminMobileRouter);
+// Infrastructure / DevOps
+router.use("/v1/metrics", metricsRouter);
+router.use("/v1/admin/infrastructure", adminInfrastructureRouter);
 // Enterprise Platform routes
 router.use("/v1/admin/crm", adminCrmRouter);
 router.use("/v1/admin/bi", adminBiRouter);
